@@ -11,3 +11,7 @@ Thumbs.db
 *.local
 fixtures/large/
 corpus/
+
+e2e/.artifacts/
+test-results/
+.tmpdata/
